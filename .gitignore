@@ -38,3 +38,10 @@ geoip.new.csv.gz
 # Local leftovers
 _backup_*/
 _to_delete/
+
+# 배포용 릴리스 폴더
+# FtpServer.ini 도 포함 (계정 해시가 들어 있음에 주의)
+!releases/
+!releases/FtpServer.exe
+!releases/Greeting.txt
+!releases/FtpServer.ini

@@ -1,0 +1,21 @@
+﻿
+	%Name[%IP]님께서 입장하셨습니다.
+
+	오늘은 %Date 이며, 현재 시간은 %Time 입니다.
+
+	지난 24시간 동안 %U24h 분께서 방문하셨습니다.
+
+	이 FTP 서버는 %ServerDays 일 %ServerHours 시간 %ServerMins 분 %ServerSecs 초 동안 가동 중입니다.
+
+	--현재 서버 상태--
+
+	전체 방문자 수     : %UAll 명
+	현재 접속자 수     : %UNow 명
+	다운로드된 용량    : %ServerKbDown Kb
+	업로드된 용량      : %ServerKbUp Kb
+	다운로드된 파일 수 : %ServerFilesDown 개
+	업로드된 파일 수   : %ServerFilesUp 개
+	평균 대역폭        : %ServerAvg Kb/sec
+	현재 대역폭        : %ServerKBps Kb/sec
+
+	즐거운 하루 되세요.
