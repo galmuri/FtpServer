@@ -1,0 +1,2 @@
+업그레이드 순서
+새 FtpServer.exe를 new에 넣고 update.bat을 실행하면 서비스와 창이 같이 교체됩니다. 
